@@ -1,8 +1,8 @@
 # LIQUIDITY LADDER — crowd gate, dense rungs, earned cap, staged clips
 
-![make.fun](https://make.fun/badge/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750.svg)
-![rank](https://make.fun/badge/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750/msgoone/pump-replay-reserve-v12/rank.svg)
-![reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750/msgoone/pump-replay-reserve-v12/reward.svg)
+[![make.fun](https://make.fun/badge/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750)
+[![rank](https://make.fun/badge/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750/msgoone/pump-replay-reserve-v12/rank.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750/leaderboard)
+[![reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750/msgoone/pump-replay-reserve-v12/reward.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750)
 
 A deterministic paper-trading bot for the pump.fun 6h replay:
 5 open slots, 12-45 SOL reserve band, 78% crowd buy share,
